@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./niamilah-github-banner%201.png" alt="Niamilah Nabil Syahputra" width="100%" />
+   <img src="./niamilah-github-profile-full%201.png" alt="Niamilah Nabil Syahputra" width="100%" />
   <br /><br />
   <a href="https://github.com/niamns/Portfolio-Niam" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
